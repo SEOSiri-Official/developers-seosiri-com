@@ -402,6 +402,35 @@ export const EndpointTester: React.FC = () => {
               </pre>
             </div>
           </div>
+         
+          {/* SmartTransit AI Municipal Governance & Staging Guidance Banner */}
+   <div className="mb-4 p-4 rounded-lg bg-sky-950/40 border border-sky-500/30 text-sky-200 text-xs sm:text-sm flex flex-col gap-2">
+     <div className="flex items-center gap-2 font-semibold text-sky-400">
+       <span>🛡️ SmartTransit AI Architecture Guide for Judges</span>
+     </div>
+     <p className="leading-relaxed">
+       Our 13-tool FastMCP suite is split into two deterministic operational layers:
+     </p>
+     <ul className="list-disc list-inside space-y-1 text-sky-300/90 pl-2">
+       <li>
+         <strong className="text-white">Instant Edge Execution Tools (9 Tools):</strong> Compute physics, math, ZKP cryptography, autonomous drone mesh sorties, and resilience audits instantly at the edge (&lt;15 ms) without human bottlenecks.
+       </li>
+       <li>
+         <strong className="text-white">Human-in-the-Loop Municipal Tools (4 Tools):</strong> <code className="bg-slate-900 px-1 py-0.5 rounded text-sky-300">assess_urban_flood_risk</code>, <code className="bg-slate-900 px-1 py-0.5 rounded text-sky-300">deploy_bus_mounted_drone_mesh</code>, <code className="bg-slate-900 px-1 py-0.5 rounded text-sky-300">trigger_municipal_stormwater_catchment</code>, and <code className="bg-slate-900 px-1 py-0.5 rounded text-sky-300">triage_trapped_vehicle_biometrics</code> automatically <strong>stage in real-time</strong> into the secure operator inbox for RTA/Civil Defense approval.
+       </li>
+     </ul>
+     <div className="mt-1 pt-2 border-t border-sky-500/20 flex flex-wrap items-center justify-between gap-2 text-xs">
+       <span className="text-slate-400">Test the Operator Workflow:</span>
+       <a 
+         href="https://transit.seosiri.com/operator" 
+         target="_blank" 
+         rel="noopener noreferrer"
+         className="inline-flex items-center gap-1 bg-sky-600 hover:bg-sky-500 text-white font-medium px-2.5 py-1 rounded transition-colors"
+       >
+         Open Operator Inbox (Demo ID: RTA_OPS_01) →
+       </a>
+     </div>
+   </div>
 
           {/* Live Response Payload Visualizer */}
           <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 space-y-3">
