@@ -268,7 +268,7 @@ export const EndpointTester: React.FC = () => {
             </div>
             <div className="text-xs text-slate-300 space-y-1.5">
               <div>• <span className="text-slate-400">Operator IDs:</span> <code className="text-sky-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">RTA_OPS_01</code> through <code className="text-sky-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">RTA_OPS_20</code></div>
-              <div>• <span className="text-slate-400">Passcode:</span> <code className="text-emerald-400 font-mono bg-slate-950 px-1.5 py-0.5 rounded font-bold">RTA-Shadow-2026!</code></div>
+              <div>• <span className="text-slate-400">Passcode:</span> <code className="text-emerald-400 font-mono bg-slate-950 px-1.5 py-0.5 rounded font-bold"> HHHBMAM@#n1982</code></div>
             </div>
           </div>
         </div>
