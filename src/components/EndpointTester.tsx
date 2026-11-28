@@ -290,7 +290,7 @@ export const EndpointTester: React.FC = () => {
           </div>
 
          {activeModule && activeModule.title && activeModule.title.toLowerCase().includes('smarttransit') && (
-  <div className="col-span-full mb-6 p-5 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 border border-sky-500/30 text-slate-200 shadow-2xl">
+  <div className="col-span-full mb-6 p-5 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 border border-sky-500/40 text-slate-200 shadow-2xl">
     <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-800">
       <div className="flex items-center gap-3">
         <div className="p-2.5 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 font-bold text-lg">
@@ -327,7 +327,7 @@ export const EndpointTester: React.FC = () => {
           <span>🔑</span> Judge Instant Evaluation Credentials
         </div>
         <div className="text-xs text-slate-300 space-y-1.5">
-          <div>• <span className="text-slate-400">Operator IDs:</span> <code className="text-sky-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">RTA_OPS_01</code> through <code className="text-sky-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">RTA_OPS_20</code> (Multi-seat concurrent)</div>
+          <div>• <span className="text-slate-400">Operator IDs:</span> <code className="text-sky-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">RTA_OPS_01</code> through <code className="text-sky-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">RTA_OPS_20</code></div>
           <div>• <span className="text-slate-400">Passcode:</span> <code className="text-emerald-400 font-mono bg-slate-950 px-1.5 py-0.5 rounded font-bold">RTA-Shadow-2026!</code></div>
         </div>
       </div>
