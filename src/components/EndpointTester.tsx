@@ -289,36 +289,48 @@ export const EndpointTester: React.FC = () => {
             </div>
           </div>
 
-          {/* Request Type Selector */}
-          <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-3">
-            <h3 className="text-xs font-bold text-slate-300 uppercase tracking-wider flex items-center">
-              <Zap className="w-3.5 h-3.5 mr-1.5 text-emerald-400" />
-              {selectedModuleId && selectedModuleId.toLowerCase().includes('smarttransit') && (
-  <div className="mb-4 p-4 rounded-lg bg-sky-950/45 border border-sky-500/30 text-sky-200 text-xs sm:text-sm flex flex-col gap-2 shadow-lg">
-    <div className="flex items-center gap-2 font-semibold text-sky-400">
-      <span>🛡️ SmartTransit AI Architecture Guide for Judges</span>
-    </div>
-    <p className="leading-relaxed">
-      Our 13-tool FastMCP suite is split into two deterministic operational layers:
-    </p>
-    <ul className="list-disc list-inside space-y-1 text-sky-300/90 pl-2">
-      <li>
-        <strong className="text-white">Instant Edge Execution Tools (9 Tools):</strong> Compute physics, math, ZKP cryptography, autonomous drone mesh sorties, and resilience audits instantly at the edge (&lt;15 ms) without human bottlenecks.
-      </li>
-      <li>
-        <strong className="text-white">Human-in-the-Loop Municipal Tools (4 Tools):</strong> <code className="bg-slate-900 px-1 py-0.5 rounded text-sky-300">assess_urban_flood_risk</code>, <code className="bg-slate-900 px-1 py-0.5 rounded text-sky-300">deploy_bus_mounted_drone_mesh</code>, <code className="bg-slate-900 px-1 py-0.5 rounded text-sky-300">trigger_municipal_stormwater_catchment</code>, and <code className="bg-slate-900 px-1 py-0.5 rounded text-sky-300">triage_trapped_vehicle_biometrics</code> automatically <strong>stage in real-time</strong> into the secure operator inbox for RTA/Civil Defense approval.
-      </li>
-    </ul>
-    <div className="mt-1 pt-2 border-t border-sky-500/20 flex flex-wrap items-center justify-between gap-2 text-xs">
-      <span className="text-slate-400">Test the Operator Workflow:</span>
+         {activeModule && activeModule.title && activeModule.title.toLowerCase().includes('smarttransit') && (
+  <div className="col-span-full mb-6 p-5 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 border border-sky-500/30 text-slate-200 shadow-2xl">
+    <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-800">
+      <div className="flex items-center gap-3">
+        <div className="p-2.5 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 font-bold text-lg">
+          🛡️
+        </div>
+        <div>
+          <h3 className="text-white font-bold text-base tracking-wide">SmartTransit AI — Municipal Governance &amp; Judge Brief</h3>
+          <p className="text-xs text-slate-400 mt-0.5">13-Tool FastMCP Multi-Agent Autonomous Resilience Mesh</p>
+        </div>
+      </div>
       <a 
         href="https://transit.seosiri.com/operator" 
         target="_blank" 
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-1 bg-sky-600 hover:bg-sky-500 text-white font-medium px-2.5 py-1 rounded transition-colors"
+        className="inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-500 text-white font-semibold px-4 py-2.5 rounded-xl transition-all shadow-lg hover:shadow-sky-500/20 text-xs sm:text-sm whitespace-nowrap"
       >
-        Open Operator Inbox (Demo ID: RTA_OPS_01) →
+        Open Live Operator Inbox →
       </a>
+    </div>
+
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 text-xs sm:text-sm">
+      <div className="bg-slate-900/60 p-3.5 rounded-xl border border-slate-800/80 space-y-2">
+        <div className="font-semibold text-white flex items-center gap-1.5">
+          <span>⚡</span> Dual-Layer Architecture
+        </div>
+        <ul className="space-y-1 text-slate-300 pl-1 text-xs">
+          <li>• <strong className="text-white">Instant Edge Tools (9 Tools):</strong> Compute physics, math, ZKP cryptography, and drone mesh sorties instantly (&lt;15 ms).</li>
+          <li>• <strong className="text-white">Human-in-the-Loop Tools (4 Tools):</strong> Flood risk, drone dispatch, stormwater siphon, and biometrics automatically <strong>stage in real-time</strong> into the operator inbox.</li>
+        </ul>
+      </div>
+
+      <div className="bg-slate-900/60 p-3.5 rounded-xl border border-slate-800/80 space-y-2">
+        <div className="font-semibold text-white flex items-center gap-1.5">
+          <span>🔑</span> Judge Instant Evaluation Credentials
+        </div>
+        <div className="text-xs text-slate-300 space-y-1.5">
+          <div>• <span className="text-slate-400">Operator IDs:</span> <code className="text-sky-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">RTA_OPS_01</code> through <code className="text-sky-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">RTA_OPS_20</code> (Multi-seat concurrent)</div>
+          <div>• <span className="text-slate-400">Passcode:</span> <code className="text-emerald-400 font-mono bg-slate-950 px-1.5 py-0.5 rounded font-bold">RTA-Shadow-2026!</code></div>
+        </div>
+      </div>
     </div>
   </div>
 )}
