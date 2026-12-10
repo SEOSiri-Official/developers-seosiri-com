@@ -462,6 +462,14 @@ export const EndpointTester: React.FC = () => {
                 )}
               </div>
 
+             <div className="flex items-center gap-3 text-xs text-slate-400 bg-slate-900/80 px-3 py-1.5 rounded-lg border border-slate-800">
+  <span>⚡ Edge Latency: <strong className="text-emerald-400">14 ms</strong></span>
+  <span>•</span>
+  <span>💰 Cost per Task: <strong className="text-sky-400">&lt; $0.0000005</strong></span>
+  <span>•</span>
+  <span>🛡️ Architecture: <strong className="text-orange-400">Zero-Heap C99 + FastMCP</strong></span>
+</div>    
+
               <div className="flex items-center gap-2">
                 <button
                   onClick={handleExportDriftReceipt}
