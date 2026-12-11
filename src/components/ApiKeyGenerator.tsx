@@ -233,7 +233,7 @@ export const ApiKeyGenerator: React.FC = () => {
       `Developer Portal : https://developers.seosiri.com\n\n` +
       `Best regards,\n` +
       `Momenul Ahmad\n` +
-      `Lead Systems Architect, SEOSiri Enterprise Labs\n` +
+      `Lead Systems Architect, SEOSiri\n` +
       `info@seosiri.com`
     );
 

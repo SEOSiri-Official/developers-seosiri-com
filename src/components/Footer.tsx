@@ -17,7 +17,7 @@ export const Footer: React.FC<FooterProps> = ({ onViewChange }) => {
           
           {/* Col 1: Brand Tagline & Lead Architect */}
           <div className="space-y-2 text-left">
-            <h4 className="text-white font-bold text-sm tracking-tight">SEOSiri Enterprise Labs</h4>
+            <h4 className="text-white font-bold text-sm tracking-tight">SEOSiri</h4>
             <p className="text-[11px] text-emerald-400 font-mono">
               Developers and Development Resources by SEOSiri
             </p>
@@ -190,7 +190,7 @@ export const Footer: React.FC<FooterProps> = ({ onViewChange }) => {
         {/* Bottom Bar */}
         <div className="pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px]">
           <p className="text-slate-400 text-center sm:text-left m-0">
-            © 2026 SEOSiri Enterprise Labs. Designed by <a href="https://www.seosiri.com/p/about.html" rel="nofollow noopener noreferrer" className="text-slate-200 font-bold hover:text-sky-400 transition-colors">{LEAD_ARCHITECT.name}</a>. Licensed under MIT Open Source.
+            © 2026 SEOSiri. Designed by <a href="https://www.seosiri.com/p/about.html" rel="nofollow noopener noreferrer" className="text-slate-200 font-bold hover:text-sky-400 transition-colors">{LEAD_ARCHITECT.name}</a>. Licensed under MIT Open Source.
           </p>
         </div>
 

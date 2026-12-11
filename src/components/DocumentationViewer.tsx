@@ -48,7 +48,7 @@ export const DocumentationViewer: React.FC<DocumentationViewerProps> = ({ initia
   const handleDownloadMarkdown = (module: MCPModule) => {
     const mdContent = `# ${module.title} (${module.pypiPackage})
 > Official Documentation & Integration Guide
-> Lead Architect: Momenul Ahmad (SEOSiri Enterprise Labs)
+> Lead Architect: Momenul Ahmad (SEOSiri)
 > Official Corporate Desk: ${OFFICIAL_CORPORATE_EMAIL}
 > Developer Portal Hub: ${DEVELOPERS_SUBDOMAIN}
 > Module Dedicated Edge Gateway: ${module.edgeUrl}
